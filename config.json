@@ -1,0 +1,10 @@
+{
+  "group_roles": [],
+  "solo_roles": [],
+  "announce_channel_id": null,
+  "mention_here": false,
+  "group_enabled": true,
+  "solo_enabled": true,
+  "disabled_games": [],
+  "points": {}
+}
